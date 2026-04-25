@@ -1,0 +1,12 @@
+.book{
+  width: 100vw;
+  height: 60vh;
+  border: 1px solid #ccc; 
+  /* background: yellow; */
+}
+
+.app {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #faf9f7 0%, #f5f2ed 100%);
+}

@@ -1,0 +1,63 @@
+.booklist{
+    margin: 0px 10px;
+}
+
+.booklist h3{
+  margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #2c2c2c;
+} 
+
+.display-genre{
+  display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.display-genre img{
+  cursor: pointer;
+  transition: transform 0.3s ease;
+    width: 24px;
+    height: 24px;
+}
+
+.display-genre img:hover {
+    transform: translateX(4px);
+}
+
+.books{
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 20px;
+    border: none;
+    outline: none;
+    margin: 0;
+    padding:  2px 0;
+    scroll-behavior: smooth;  
+ }
+
+ .books::-webkit-scrollbar {
+   display: none;
+ }
+
+ /* .books::-webkit-scrollbar {
+    height: 6px;
+}
+
+.books::-webkit-scrollbar-track {
+    background: rgba(212, 137, 95, 0.1);
+    border-radius: 10px;
+}
+
+.books::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #d4895f 0%, #b8713a 100%);
+    border-radius: 10px;
+}
+
+.books::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #c87a50 0%, #a8632f 100%);
+} */
